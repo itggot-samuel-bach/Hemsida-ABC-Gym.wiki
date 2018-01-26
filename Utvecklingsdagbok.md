@@ -13,3 +13,22 @@ Jag har lärt mig att börja använda github och hur man sätter upp det. Det ä
 ## Vad ska jag göra nästa gång?
 
 Nästa gång så ska jag börja vidareutveckla min css fil och html fil för att kunna börja bygga menyer och grid system utifrån den för att få en grundläggande hemsida som jag kan jobba vidare på. 
+
+
+# 2018-01-26
+
+## Vad har jag gjort idag?
+
+* Jag har gjort grunderna för min css och min html design
+* Har börjat experimentera kring hur jag vill utforma hemsidan och vad som är bäst att göra
+* Jag började också jobba med hamburgermenyn
+
+## Vad har jag lärt mig / Vad var svårt?
+
+Jag har lärt mig att implementera ikoner som fonter vilket gör det lättare för mig att hantera dem och ha möjligheten att lägga dem var jag vill på sidan samt designa dem hur jag vill.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag göra klart startsidan och börja arbeta på hamburgermenyn för att få den att se så bra ut som möjligt. Efter att jag har gjort det så ska jag börja lägga in länkar på den till framtida delsidor.
+
+

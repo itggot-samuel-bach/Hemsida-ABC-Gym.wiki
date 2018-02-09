@@ -45,7 +45,23 @@ Jag har lärt mig att vara väldigt försiktig med grids då de har en tendens a
 
 ## Vad ska jag göra nästa gång?
 
-Nästa gång ska jag göra klart hamburgermenyn och börja arbeta på andra delen av hemsidan..
+Nästa gång ska jag göra klart hamburgermenyn och börja arbeta på andra delen av hemsidan.
+
+
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+* Jag har färdigställt första sidan på min hemsida inkluderat hamburgermenyn.
+* Jag har jobbat med att förbereda min andra sida på hemsidan (våra gym). 
+
+## Vad har jag lärt mig / Vad var svårt?
+
+Jag har lärt mig att göra hamburgermenyer och hur man kan anpassa dem. Jag har också lärt mig att grids inte alltid fungerar som man vill att de ska. Något annat jag också har lärt mig är hur man kan skapa en transaction i en hamburgermeny, behöver bara implementera detta.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag börja arbeta på andra sidan av hemsidan och kunna förhoppningsvis färdigställa den.
 
 
 

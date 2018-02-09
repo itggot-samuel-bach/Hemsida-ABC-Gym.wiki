@@ -32,3 +32,20 @@ Jag har lärt mig att implementera ikoner som fonter vilket gör det lättare f�
 Nästa gång ska jag göra klart startsidan och börja arbeta på hamburgermenyn för att få den att se så bra ut som möjligt. Efter att jag har gjort det så ska jag börja lägga in länkar på den till framtida delsidor.
 
 
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+* Jag har nästan färdigställt första sidan på min hemsida
+* Jag har börjat med att marginellt designa den andra sidan på min hemsida.
+
+## Vad har jag lärt mig / Vad var svårt?
+
+Jag har lärt mig att vara väldigt försiktig med grids då de har en tendens att inte fungera som man har tänkt sig.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag göra klart hamburgermenyn och börja arbeta på andra delen av hemsidan..
+
+
+

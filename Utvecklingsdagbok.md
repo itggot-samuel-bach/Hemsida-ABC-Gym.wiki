@@ -64,4 +64,18 @@ Jag har lärt mig att göra hamburgermenyer och hur man kan anpassa dem. Jag har
 Nästa gång ska jag börja arbeta på andra sidan av hemsidan och kunna förhoppningsvis färdigställa den.
 
 
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
+* Jag har gjort klart min första sida på hemsidan.
+* Jag har börjat arbeta på min andra sida på hemsidan (logga in / registrera sig sidan).
+
+## Vad har jag lärt mig / Vad var svårt?
+
+Idag har jag lärt mig hur jag bättre kan använda mig av grids samt hur jag ska göra för att färdigställa min hemsida. Jag har också lärt mig textarea som agerar som en div med undantaget att man kan skriva i dem.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag göra klart min andra sida och förhoppningsvis hinna göra den någorlunda bra samt kunna börja arbeta på dem andra sidorna av min hemsida.
 

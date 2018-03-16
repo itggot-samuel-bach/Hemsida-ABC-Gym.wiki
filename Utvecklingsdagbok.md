@@ -79,3 +79,20 @@ Idag har jag lärt mig hur jag bättre kan använda mig av grids samt hur jag sk
 
 Nästa gång ska jag göra klart min andra sida och förhoppningsvis hinna göra den någorlunda bra samt kunna börja arbeta på dem andra sidorna av min hemsida.
 
+
+# 2018-03-16
+
+## Vad har jag gjort idag?
+
+* Jag har gått igenom och tänkt ut hur jag ska förbättra min sida
+* Jag har börjat arbeta på förbättra prestandan på min hemsida genom att kombinera alla css-filerna in i en. 
+
+## Vad har jag lärt mig / Vad var svårt?
+
+Jag har lärt mig att kombinera css-filer och hur man kan göra det på ett smidigt sätt. Det är fortfarande inte enkelt men jag har lärt mig hur jag kan göra det utan att sidan kollapsar.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag arbeta färdigt med css-delen samt lägga till photoshop filen som jag kommer att göra hemma. Jag kommer också arbeta på att lägga in mer avancerade dom-script.
+
+
